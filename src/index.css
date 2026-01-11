@@ -1,0 +1,56 @@
+@import "tailwindcss";
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen background + centering */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9966, #ff5e62); /* orange-pink gradient */
+  font-family: Arial, sans-serif;
+}
+
+/* Password box styling */
+.passwordBox {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  gap: 12px;
+}
+
+/* Input */
+.passwordBox input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 10px;
+  flex: 1;
+  border-radius: 8px;
+  background: #f2f2f2;
+}
+
+/* Button */
+.passwordBox button {
+  border: none;
+  outline: none;
+  background: #2b2a2a;
+  color: #fff;
+  padding: 10px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.passwordBox button:hover {
+  background: #e14e52;
+}
